@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Website Resume Digital</title>
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">MyResume</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#about">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Pengalaman</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#cert">Sertifikasi</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="assets/img/pp.jpg" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Profil Saya</h5>
+                    <p>Naufal Nashihun Nizhom</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/img/ERP penjulan2.png" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Project</h5>
+                    <p>Pengalaman dalam berbagai project web ERP</p>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <img src="assets/img/foto perekepan data3.png" class="d-block w-100" style="height: 400px; object-fit: cover;">
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Project</h5>
+                    <p>Pengalaman membuat website perekap data notaris</p>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <div class="container mt-3">
+        <div class="alert alert-success">Selamat datang di Web Resume saya!</div>
+    </div>
+    <section id="about" class="container my-5">
+        <h2>Tentang Saya</h2>
+        <p>Saya Naufal Nashihun Nizhom adalah seorang developer yang fokus pada pengembangan web modern menggunakan Bootstrap dan teknologi terbaru.</p>
+    </section>
+    <section id="experience" class="container my-5">
+        <h2>Pengalaman Kerja</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Notaris dan PPAT</h5>
+                        <span class="badge bg-primary">2024</span>
+                        <p class="card-text">Membuat Akta Otentik, Menyimpan Dokumen sebagai Minuta Akta</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Telkom</h5>
+                        <span class="badge bg-success">2023</span>
+                        <p class="card-text">Pasang dan kelola internet (IndiHome), maintance pemilaharan jaringan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="cert" class="container my-5">
+        <h2>Sertifikasi</h2>
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th>Nama</th>
+                    <th>Penyelenggara</th>
+                    <th>Tahun</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Jointer Fiber Optik</td>
+                    <td>Telkom</td>
+                    <td>2021</td>
+                </tr>
+                <tr>
+                    <td>Designer</td>
+                    <td>CV.Mulya LestariCisco / MikroTik</td>
+                    <td>2022</td>
+                </tr>
+                <tr>
+                    <td>Cisco / MikroTik</td>
+                    <td>SMK Dwija Bhakti </td>
+                    <td>2022</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+    <section class="container my-5">
+        <h2>Skills</h2>
+        <ul class="list-group">
+            <li class="list-group-item">HTML, CSS, Bootstrap</li>
+            <li class="list-group-item">JavaScript</li>
+            <li class="list-group-item">Pasang Baru Wi-Fi</li>
+            <li class="list-group-item">Maintance </li>
+            <li class="list-group-item">Designer </li>
+        </ul>
+    </section>
+    <section id="contact" class="container my-5">
+        <h2>Kontak</h2>
+        <form>
+            <div class="mb-3">
+                <label class="form-label">Nama</label>
+                <input type="text" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Pesan</label>
+                <textarea class="form-control"></textarea>
+                <section class="bg-primary text-white text-center p-5">
+                    <div class="container">
+                        <br>
+                        <h1 class="display-4">Terima Kasih Sudah Mengunjungi</h1>
+                        <p class="lead">Tertarik bekerja sama dengan saya?</p>
+                        <button class="btn btn-light mt-3" data-bs-toggle="modal" data-bs-target="#hireModal">
+            Hire Me
+        </button>
+                    </div>
+                </section>
+    </section>
+    <div class="modal fade" id="hireModal">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Hire Me</h5>
+                    <button class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Silakan hubungi saya melalui email untuk kerja sama.</p>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer class="bg-dark text-white text-center p-3">
+        <p>&copy; 2026 Naufal Nashihun Nizhom</p>
+    </footer>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
